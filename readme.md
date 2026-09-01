@@ -17,6 +17,21 @@
 - **Mount Point:** `/mnt/fusionio`
 - **Filesystem UUID:** `78478395-6c59-467e-b438-53a8dfc947b8`
 
+## Upstream Build Environment
+
+Fusion-io kernel modules are rebuilt using ich777's Unraid kernel build environment:
+
+- [ich777/unraid_kernel](https://github.com/ich777/unraid_kernel)
+- Container image: `ghcr.io/ich777/unraid_kernel`
+
+The container provides the prepared Unraid kernel source/build environment needed to compile `iomemory-vsl.ko` for the exact kernel version returned by:
+
+```bash
+uname -r
+
+```text
+ghcr.io/ich777/unraid_kernel:gcc_14.2.0
+
 ## Background
 
 The Fusion-io ioDrive2 was originally restored to service under Unraid 7.2.x (kernel `6.12.85-Unraid`).
