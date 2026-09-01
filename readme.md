@@ -28,12 +28,15 @@ The container provides the prepared Unraid kernel source/build environment neede
 
 ```bash
 uname -r
+```
+
+For the successful Unraid 7.3.1 / kernel 6.18.33 build documented below, the container image used was:
 
 ```text
 ghcr.io/ich777/unraid_kernel:gcc_14.2.0
+```
 
 ## Background
-
 The Fusion-io ioDrive2 was originally restored to service under Unraid 7.2.x (kernel `6.12.85-Unraid`).
 
 A custom-built `iomemory-vsl` kernel module was compiled specifically for:
