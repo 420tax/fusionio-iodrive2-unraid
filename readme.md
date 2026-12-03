@@ -3,6 +3,8 @@
 **Author:** James Campbell  
 **Last Updated:** 2026-06-05
 
+For the next maintenance window, see [Unraid 7.4.1 upgrade preparation](docs/UNRAID-7.4.1-UPGRADE-PREPARATION.md) and the companion [NUMBERS-UNRAID operations repository](https://github.com/420tax/NUMBERS-UNRAID).
+
 ## System
 
 - **Unraid:** 7.3.1
